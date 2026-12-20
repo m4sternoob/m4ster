@@ -6,7 +6,7 @@
 
 ### Game Programmer · Unity · Unreal Engine 5 · Native Apps
 
-I build physics-driven multiplayer games, native cross-platform apps, and AI tooling — 211 shipped projects and counting.
+I build physics-driven multiplayer games, native cross-platform apps, and AI tooling — 114 shipped projects and counting.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-m4ster.pages.dev-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m4ster.pages.dev)
 [![itch.io](https://img.shields.io/badge/itch.io-Play_My_Games-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://m4sternoob.itch.io)
@@ -82,7 +82,7 @@ I build physics-driven multiplayer games, native cross-platform apps, and AI too
 | [Roadmap Tracker](https://m4ster-tracker.pages.dev) | Web · Productivity | Project boards, sprints and reports for small teams. |
 | [BLACKOUT](https://m4ster-blackout.web.app) | Web · Game | Dark arena game with its own proper website door. |
 
-All 211 projects with live links, GIFs and downloads: **[m4ster.pages.dev](https://m4ster.pages.dev)**
+All 114 projects with live links, GIFs and downloads: **[m4ster.pages.dev](https://m4ster.pages.dev)**
 
 ## Contribution Snake
 
@@ -102,7 +102,7 @@ All 211 projects with live links, GIFs and downloads: **[m4ster.pages.dev](https
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-211_Projects-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m4ster.pages.dev)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-114_Projects-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m4ster.pages.dev)
 [![itch.io](https://img.shields.io/badge/ITCH.IO-Play_My_Games-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://m4sternoob.itch.io)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-wth.m4ster-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/wth.m4ster)
 
